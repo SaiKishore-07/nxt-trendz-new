@@ -1,0 +1,181 @@
+.product-item {
+  width: 31%;
+  background-color: #fff;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s;
+  margin-bottom: 10px;
+}
+
+.product-item:hover {
+  transform: translateY(-5px);
+}
+
+.thumbnail {
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  object-fit: cover;
+}
+
+.link-item {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+}
+
+.title {
+  color: #171f46;
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-top: 8px;
+  margin-bottom: 15px;
+}
+
+.brand {
+  color: #6b607c;
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.product-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2px;
+}
+
+.price {
+  color: #171f46;
+  font-size: 1.25rem;
+  font-weight: 700;
+  padding-top: 5px;
+}
+
+.rating-container {
+  display: flex;
+  align-items: center;
+  background-color: #3b82f6;
+  border-radius: 6px;
+  padding: 6px 16px;
+}
+
+.rating {
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-right: 4px;
+}
+
+.star {
+  height: 20px;
+  width: 20px;
+  margin-bottom: 3px;
+}
+
+/* 📱 Responsive - 1024px */
+@media (max-width: 1024px) {
+  .product-item {
+    width: 30%;
+  }
+
+  .title {
+    font-size: 1.25rem;
+  }
+
+  .brand {
+    font-size: 0.9rem;
+  }
+
+  .price {
+    font-size: 1rem;
+  }
+
+  .rating {
+    font-size: 0.9rem;
+  }
+
+  .star {
+    height: 15px;
+    width: 15px;
+  }
+}
+
+/* 📱 Responsive - 768px */
+@media (max-width: 768px) {
+  .product-item {
+    width: 47%;
+  }
+  .primedeals-list-heading {
+    font-size: 2.3rem;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .brand {
+    font-size: 1.15rem;
+  }
+
+  .price {
+    font-size: 1.25rem;
+  }
+
+  .rating {
+    font-size: 1.14rem;
+  }
+
+  .star {
+    height: 18px;
+    width: 18px;
+  }
+}
+
+@media (max-width: 554px) {
+  .product-item {
+    width: 46.5%;
+  }
+  .primedeals-list-heading {
+    font-size: 1.8rem;
+  }
+}
+/* 📱 Responsive - 480px */
+@media (max-width: 480px) {
+  .product-item {
+    width: 100%;
+  }
+  .primedeals-list-heading {
+    font-size: 2rem;
+    line-height: 1.4;
+  }
+  .prime-deals-section {
+    padding: 1rem;
+  }
+
+  .title {
+    font-size: 1.75rem;
+  }
+
+  .brand {
+    font-size: 1.15rem;
+  }
+
+  .price {
+    font-size: 1.15rem;
+  }
+
+  .rating {
+    font-size: 1.15rem;
+  }
+
+  .star {
+    height: 18px;
+    width: 18px;
+  }
+}

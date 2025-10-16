@@ -1,0 +1,14 @@
+.product-sections {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  max-width: 1200px;
+  padding: 10px 0;
+  margin: 0 10%;
+}
+
+@media (max-width: 1024px) {
+  .product-sections {
+    margin: 0 5%;
+  }
+}

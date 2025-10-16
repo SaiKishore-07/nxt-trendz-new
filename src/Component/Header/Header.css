@@ -1,0 +1,126 @@
+.nav-header {
+  border-bottom: 2px solid rgb(243, 243, 243);
+  margin-left: 10%;
+  margin-right: 10%;
+  padding-top: 20px;
+  padding-bottom: 10px;
+}
+
+.navbar-large-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.nav-menu {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  flex: 1;
+  list-style-type: none;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #475569;
+  font-weight: 500;
+  font-size: 1.50rem;
+}
+
+.nav-link:hover {
+  color: #0b69ff;
+  text-decoration: none;
+}
+
+.nav-menu-list {
+  text-decoration: none;
+  padding-left: 10px;
+  display: flex;
+  margin-right: 4%;
+}
+
+.logout-destokp-btn {
+  font-size: 1.25rem;
+  background: #0967d2;
+  padding: 8px 25px;
+  color: white;
+  border: none;
+  outline: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.logout-destokp-btn:hover {
+  background-color: #054a9d;
+}
+
+.website-logo {
+  width: 200px;
+  height: auto;
+}
+
+.navbar-mobile-logo-container {
+  display: none;
+}
+
+.nav-menu-mobile {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .nav-header {
+    margin: 0 5%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .nav-header {
+    margin: 10px 0px 0px;
+    padding: 0px;
+  }
+  .navbar-mobile-logo-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 10px 30px;
+  }
+
+  .nav-mobile-logo {
+    outline: none;
+    border: none;
+    background-color: white;
+    cursor: pointer;
+  }
+
+  .navbar-large-container {
+    display: none;
+  }
+
+  .nav-menu-mobile {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    background-color: rgb(232, 248, 252);
+    padding: 10px 0;
+    border-top: 1px solid rgb(243, 243, 243);
+  }
+
+  .navbar-img {
+    width: 2rem;
+  }
+
+  .nav-menu-list-mobile {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+  }
+
+  .nav-menu-item-mobile {
+    list-style: none;
+  }
+}

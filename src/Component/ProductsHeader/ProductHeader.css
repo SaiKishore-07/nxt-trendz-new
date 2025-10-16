@@ -1,0 +1,46 @@
+.products-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+  padding: 0 3%;
+}
+
+.products-list-heading {
+  color: #475569;
+  font-size: 2rem;
+  font-weight: 500;
+}
+
+.sort-by-container {
+  display: flex;
+  align-items: center;
+}
+
+.sort-by-icon {
+  font-size: 1.5rem;
+  color: #475569;
+  margin-right: 6px;
+}
+
+.sort-by {
+  color: #475569;
+  font-size: 1.25rem;
+}
+
+.sort-by-select {
+  color: #475569;
+  background-color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 500;
+  border: none;
+  padding: 1rem;
+  outline: none;
+  cursor: pointer;
+}
+
+.select-option {
+  color: #7e858e;
+  font-size: 1.25rem;
+}
